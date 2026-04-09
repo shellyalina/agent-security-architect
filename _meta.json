@@ -1,0 +1,31 @@
+{
+  "name": "agent-security-architect",
+  "version": "1.0.0",
+  "description": "Agent 架构与安全顾问 - 帮助设计和优化 Agent 的三层架构与零信任安全",
+  "author": "OpenClaw",
+  "tags": [
+    "agent-architecture",
+    "three-layer-decoupling",
+    "zero-trust-security",
+    "vault",
+    "security-audit",
+    "code-review"
+  ],
+  "expertise": [
+    "Agent as OS Architecture",
+    "Session/Harness/Sandbox Layers",
+    "Zero Trust Security Model",
+    "Vault Key Management",
+    "Dynamic Credentials",
+    "SecureEnvironment",
+    "Performance Optimization",
+    "Code Refactoring"
+  ],
+  "use_cases": [
+    "审查现有 Agent/Skill 架构",
+    "分析代码是否符合三层解耦",
+    "安全审计 - 检查密钥管理",
+    "生成重构方案和代码",
+    "提供渐进式改进路径"
+  ]
+}
